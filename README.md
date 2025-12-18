@@ -1,11 +1,8 @@
-# Merhaba, Ben [Adın Soyadın] 👋
+# Merhaba, Ben Yakup DEMİRCİ👋
 
 ### 💻 Bilgisayar Mühendisliği Öğrencisi
 
-- 🔭 Şu an üzerinde çalıştığım proje: ...
-- 🌱 Şu an öğrendiğim teknolojiler: ...
-- 🎯 Hedefim: [Örn: Backend Developer / Yapay Zeka Uzmanı olmak]
-- 📫 Bana ulaşın: [E-posta veya LinkedIn linki]
+- 📫 Bana ulaşın: yakupdmrcx@gmail.com
 
 ### 🛠 Teknolojiler ve Araçlar
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
