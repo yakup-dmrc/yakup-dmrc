@@ -10,4 +10,4 @@
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ### 📊 GitHub İstatistiklerim
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=[KULLANICI_ADIN]&show_icons=true&theme=dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=[yakup-dmrc]&show_icons=true&theme=dark)
